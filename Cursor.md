@@ -16,4 +16,4 @@
 
 # 拡張
 
-- [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync) をインストール
+- [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync) をインストール・設定を同期
