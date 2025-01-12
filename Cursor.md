@@ -16,4 +16,4 @@
 
 # 拡張
 
-- [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync) をインストール・設定を同期
+- [Settings Sync](https://github.com/koki-develop/vscode-settings-sync/releases/latest) をインストール・設定を同期
