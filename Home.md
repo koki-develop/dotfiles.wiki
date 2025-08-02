@@ -11,4 +11,4 @@
 - [[Slack]]
 - [[Todoist]]
 - [[GitHub CLI]]
-- [[Cursor]]
+- [[VSCode]]
