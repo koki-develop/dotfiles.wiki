@@ -1,18 +1,24 @@
+# Log In
+
+GitHub アカウントでログイン
+
 # 初期設定
+
+## Customize Theme
+
+`Cursor Dark`
+
+## Quick Start
 
 | 項目 | 設定 |
 | --- | --- |
-| `Keyboard` | `Default (VS Code)` |
-| `Language for AI` | `日本語` |
-| `Add Terminal Command` | `Install "cursor"` |
+| `Use keybindings from` | `VS Code` |
 
-## Data Preferences
+## Review Settings
 
-`Privacy Mode`
-
-## Log In
-
-- GitHub アカウントでログイン
+| 項目 | 設定 |
+| --- | --- |
+| `Language for AI` | `Japanese` |
 
 # 拡張
 

@@ -1,10 +1,10 @@
 ユーザーアイコンからログインして同期を実行。
-ログイン情報は dcli で取得する。
+ログイン情報は keeper で取得する。
 
 ```sh
-dcli password Vivaldi
+keeper get Vivaldi
 ```
 
 ```sh
-dcli password Vivaldi --output json | jq -r '.[0].note'
+keeper clipboard-copy Vivaldi
 ```
