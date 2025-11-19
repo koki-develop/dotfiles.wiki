@@ -8,3 +8,5 @@ keeper get Vivaldi
 ```sh
 keeper clipboard-copy Vivaldi
 ```
+
+既定のブラウザに設定する。
