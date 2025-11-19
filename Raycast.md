@@ -14,11 +14,3 @@
 | 項目 | 設定 |
 | --- | --- |
 | `Raycast Hotkey` | `⌘` `Space` |
-
-## AI
-
-### Window
-
-| 項目 | 設定 |
-| --- | --- |
-| `Always on top` | 有効 |
