@@ -11,4 +11,3 @@
 - [[Slack]]
 - [[Todoist]]
 - [[GitHub CLI]]
-- [[VSCode]]
