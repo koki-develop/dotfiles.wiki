@@ -5,7 +5,7 @@
 
 # アプリケーション
 
-- [[Vivaldi]]
+- [[Dia]]
 - [[Raycast]]
 - [[Hidden Bar]]
 - [[Slack]]
