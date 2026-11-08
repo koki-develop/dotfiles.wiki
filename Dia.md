@@ -2,11 +2,11 @@
 ログイン情報は keeper で取得する。
 
 ```sh
-keeper get Vivaldi
+keeper get "Dia Browser"
 ```
 
 ```sh
-keeper clipboard-copy Vivaldi
+keeper clipboard-copy "Dia Browser"
 ```
 
 既定のブラウザに設定する。
