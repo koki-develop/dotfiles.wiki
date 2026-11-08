@@ -1,5 +1,5 @@
-# 拡張
+# ログイン
 
 ```
-gh extension install koki-develop/gh-q
+gh auth login
 ```
